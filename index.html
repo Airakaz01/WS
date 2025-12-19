@@ -3,34 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Le Web Sémantique : Stratégie & Pratique</title>
-    <!-- Lien vers le fichier CSS mis à jour -->
+    <title>Web Sémantique : Guide de Mise en Œuvre</title>
     <link rel="stylesheet" href="style.css">
-    <!-- FontAwesome pour les icônes -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     
     <!-- Navigation -->
     <nav class="navigation">
-        <button class="nav-btn" id="prevBtn" title="Précédent">
-            <i class="fas fa-arrow-left"></i>
-        </button>
-        
-        <div class="slide-counter">
-            <span id="currentSlide">1</span> / <span id="totalSlides">--</span>
-        </div>
-        
-        <button class="nav-btn" id="nextBtn" title="Suivant">
-            <i class="fas fa-arrow-right"></i>
-        </button>
-        
-        <button class="present-btn" id="presentBtn">
-            <i class="fas fa-expand"></i> Présentation
-        </button>
+        <button class="nav-btn" id="prevBtn" title="Précédent"><i class="fas fa-arrow-left"></i></button>
+        <div class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">--</span></div>
+        <button class="nav-btn" id="nextBtn" title="Suivant"><i class="fas fa-arrow-right"></i></button>
+        <button class="present-btn" id="presentBtn"><i class="fas fa-expand"></i> Présentation</button>
     </nav>
 
-    <!-- Conteneur Principal des Slides -->
     <main class="slides-container" id="slidesContainer">
         
         <!-- SLIDE 1: Couverture -->
@@ -38,20 +24,19 @@
             <div class="slide-content">
                 <div class="slide-header">
                     <h1 class="main-title">Le Web Sémantique</h1>
-                    <h2 class="subtitle">De la donnée brute à la connaissance stratégique</h2>
+                    <h2 class="subtitle">Guide de voyage vers l'intelligence des données</h2>
                 </div>
                 <div class="slide-body">
                     <div class="divider"></div>
-                    <p class="main-description">
-                        <strong>Comprendre l'évolution : Du Web des documents au Web des données liées</strong>
-                    </p>
+                    <p class="main-description"><strong>Stratégie, Méthodologie et Mise en œuvre technique</strong></p>
                     
+                    <!-- Mise en avant de l'équipe de 5 -->
                     <div class="presenters">
-                        <div class="presenter-card"><i class="fas fa-user"></i> <span>Abdellah BOULIDAM</span></div>
-                        <div class="presenter-card"><i class="fas fa-user"></i> <span>Youness BOUMLIK</span></div>
-                        <div class="presenter-card"><i class="fas fa-user"></i> <span>Oumaima EL ALAMI</span></div>
-                        <div class="presenter-card"><i class="fas fa-user"></i> <span>Zakaria EL HOUARI</span></div>
-                        <div class="presenter-card"><i class="fas fa-user"></i> <span>Imane EL WARRAQI</span></div>
+                        <div class="presenter-card"><i class="fas fa-user-tie"></i> <span>Abdellah BOULIDAM</span></div>
+                        <div class="presenter-card"><i class="fas fa-user-tie"></i> <span>Youness BOUMLIK</span></div>
+                        <div class="presenter-card"><i class="fas fa-user-tie"></i> <span>Oumaima EL ALAMI</span></div>
+                        <div class="presenter-card"><i class="fas fa-user-tie"></i> <span>Zakaria EL HOUARI</span></div>
+                        <div class="presenter-card"><i class="fas fa-user-tie"></i> <span>Imane EL WARRAQI</span></div>
                     </div>
                     
                     <div class="supervisor">
@@ -63,35 +48,31 @@
             <footer class="slide-footer"><span class="slide-number">1</span></footer>
         </section>
 
-        <!-- SLIDE 2: Introduction & Analogie -->
+        <!-- SLIDE 2: Introduction (Analogie Carte vs Guide) -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">1. Introduction : La vision</h1>
+                    <h1 class="slide-title">1. Introduction : La Vision</h1>
                 </div>
                 <div class="slide-body">
-                    <!-- Nouvelle Analogie -->
                     <div class="analogy-box">
-                        <h4><i class="fas fa-lightbulb"></i> L'analogie de la Bibliothèque</h4>
-                        <p>
-                            Si le Web classique est une bibliothèque où l'on doit lire chaque livre pour trouver une info...<br>
-                            Le <strong>Web Sémantique</strong> est la <strong>fiche bibliographique intelligente</strong> qui indique exactement où se trouve la donnée, permettant aux machines de la lire instantanément.
-                        </p>
+                        <h4><i class="fas fa-map-marked-alt"></i> Analogie : Du Plan au Guide de Voyage</h4>
+                        <p>Le Web actuel est une immense bibliothèque en désordre. Le <strong>Web Sémantique</strong> ne se contente pas de ranger les livres : il crée un <strong>guide de voyage intelligent</strong> qui connecte les lieux (données) entre eux, permettant de découvrir des chemins invisibles à l'œil nu.</p>
                     </div>
 
                     <div class="features-grid">
                         <div class="feature-item">
-                            <i class="fas fa-th-large"></i>
+                            <i class="fas fa-database"></i>
                             <div>
-                                <h4>Le problème des Silos</h4>
-                                <p>Actuellement, les données sont enfermées dans des applications fermées.</p>
+                                <h4>Le Problème : Les Silos</h4>
+                                <p>Excel, SQL, PDF : Les données sont enfermées dans des "boîtes" hermétiques.</p>
                             </div>
                         </div>
                         <div class="feature-item">
-                            <i class="fas fa-project-diagram"></i>
+                            <i class="fas fa-share-alt"></i>
                             <div>
-                                <h4>L'objectif : Linked Data</h4>
-                                <p>Publier des données brutes pour qu'elles soient interconnectées automatiquement.</p>
+                                <h4>La Solution : Interopérabilité</h4>
+                                <p>Faire communiquer les données indépendamment des logiciels qui les ont créées.</p>
                             </div>
                         </div>
                     </div>
@@ -100,7 +81,7 @@
             <footer class="slide-footer"><span class="slide-number">2</span></footer>
         </section>
 
-        <!-- SLIDE 3: Définition et Comparaison -->
+        <!-- SLIDE 3: Comparaison -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
@@ -109,30 +90,22 @@
                 <div class="slide-body">
                     <div class="comparison-container">
                         <div class="web-column classic-web">
-                            <div class="web-header">
-                                <i class="fas fa-globe"></i>
-                                <h3>Web Classique</h3>
-                            </div>
+                            <div class="web-header"><i class="fas fa-file-alt"></i><h3>Web Documents</h3></div>
                             <ul class="features-list">
-                                <li>Web de <strong>Documents</strong> (HTML)</li>
-                                <li>Liens hypertextes simples</li>
-                                <li>Conçu pour la lecture <strong>humaine</strong></li>
-                                <li>Recherche par mots-clés (texte)</li>
+                                <li>Centré sur l'affichage (HTML)</li>
+                                <li>Liens entre pages</li>
+                                <li>Lecture Humaine</li>
+                                <li>Recherche par <strong>Mots-clés</strong></li>
                             </ul>
                         </div>
-                        
                         <div class="vs-separator"><span>VS</span></div>
-                        
                         <div class="web-column semantic-web">
-                            <div class="web-header">
-                                <i class="fas fa-network-wired"></i>
-                                <h3>Web Sémantique</h3>
-                            </div>
+                            <div class="web-header"><i class="fas fa-project-diagram"></i><h3>Web Sémantique</h3></div>
                             <ul class="features-list">
-                                <li>Web de <strong>Données</strong> (RDF)</li>
-                                <li>Relations logiques et typées</li>
-                                <li>Exploitable par les <strong>machines</strong></li>
-                                <li>Recherche par le sens (contexte)</li>
+                                <li>Centré sur le sens (RDF)</li>
+                                <li>Liens entre concepts</li>
+                                <li>Compréhension Machine</li>
+                                <li>Recherche par <strong>Contexte</strong></li>
                             </ul>
                         </div>
                     </div>
@@ -141,7 +114,7 @@
             <footer class="slide-footer"><span class="slide-number">3</span></footer>
         </section>
 
-        <!-- SLIDE 4: Évolution Historique -->
+        <!-- SLIDE 4: Évolution -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
@@ -151,24 +124,15 @@
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="timeline-marker">1.0</div>
-                            <div class="timeline-content">
-                                <h4>Web Statique</h4>
-                                <p>Lecture seule, pages HTML simples.</p>
-                            </div>
+                            <div class="timeline-content"><h4>Web Statique</h4><p>Diffusion d'information (Lecture seule)</p></div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-marker">2.0</div>
-                            <div class="timeline-content">
-                                <h4>Web Social</h4>
-                                <p>Interaction, contenu généré par l'utilisateur (réseaux sociaux).</p>
-                            </div>
+                            <div class="timeline-content"><h4>Web Social</h4><p>Interaction & Contenu utilisateur</p></div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-marker">3.0</div>
-                            <div class="timeline-content">
-                                <h4>Web Sémantique</h4>
-                                <p>Intelligence, données liées, compréhension machine (Tim Berners-Lee).</p>
-                            </div>
+                            <div class="timeline-content"><h4>Web Sémantique</h4><p>Données liées & Intelligence Artificielle</p></div>
                         </div>
                     </div>
                 </div>
@@ -176,39 +140,38 @@
             <footer class="slide-footer"><span class="slide-number">4</span></footer>
         </section>
 
-        <!-- SLIDE 5: Les 5 Grands Usages (Nouveau contenu) -->
+        <!-- SLIDE 5: Les 5 Usages Stratégiques -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
                     <h1 class="slide-title">4. Les 5 Grands Usages</h1>
-                    <h3 class="subtitle">Au-delà de la simple recherche</h3>
                 </div>
                 <div class="slide-body">
                     <div class="usage-grid">
                         <div class="usage-item">
-                            <i class="fas fa-link"></i>
+                            <i class="fas fa-network-wired"></i>
                             <h5>1. Données Liées</h5>
-                            <p>Réexploiter et croiser les patrimoines de données existants.</p>
+                            <p>Connecter les silos de données existants.</p>
                         </div>
                         <div class="usage-item">
-                            <i class="fas fa-search-location"></i>
+                            <i class="fas fa-search-plus"></i>
                             <h5>2. Parcours & Requêtes</h5>
-                            <p>Naviguer entre les "bulles" de données via SPARQL.</p>
+                            <p>Découvrir des infos cachées via SPARQL.</p>
                         </div>
                         <div class="usage-item">
-                            <i class="fas fa-language"></i>
+                            <i class="fas fa-balance-scale"></i>
                             <h5>3. Normalisation</h5>
-                            <p>Partager un vocabulaire commun (Médecine, Finance).</p>
+                            <p>Langage commun (Juridique, Médical).</p>
                         </div>
                         <div class="usage-item">
                             <i class="fas fa-brain"></i>
                             <h5>4. Info Cognitive</h5>
-                            <p>Faciliter la prise de décision Homme/Machine.</p>
+                            <p>Raisonnement machine & aide à la décision.</p>
                         </div>
                         <div class="usage-item">
-                            <i class="fas fa-cubes"></i>
+                            <i class="fas fa-globe"></i>
                             <h5>5. Transdisciplinaire</h5>
-                            <p>Des solutions applicables à tous les métiers.</p>
+                            <p>Interopérabilité entre métiers différents.</p>
                         </div>
                     </div>
                 </div>
@@ -220,24 +183,24 @@
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">5. Principes Fondamentaux</h1>
+                    <h1 class="slide-title">5. Concepts Techniques</h1>
                 </div>
                 <div class="slide-body">
                     <div class="principles-grid">
                         <div class="principle-card">
-                            <i class="fas fa-tags"></i>
+                            <i class="fas fa-tag"></i>
                             <h3>Métadonnées</h3>
-                            <p>Information sur l'information. Décrit le contenu pour qu'il soit compréhensible.</p>
+                            <p>Décrire la donnée pour qu'elle soit auto-explicative.</p>
                         </div>
                         <div class="principle-card">
-                            <i class="fas fa-project-diagram"></i>
+                            <i class="fas fa-sitemap"></i>
                             <h3>Ontologie</h3>
-                            <p>Ensemble structuré de concepts et de relations définissant un domaine de connaissance.</p>
+                            <p>Le "dictionnaire" qui définit les concepts et relations.</p>
                         </div>
                         <div class="principle-card">
                             <i class="fas fa-cogs"></i>
                             <h3>Inférence</h3>
-                            <p>Capacité de la machine à déduire de nouvelles informations logiques à partir des données existantes.</p>
+                            <p>La machine déduit : "Si A est père de B, alors B est enfant de A".</p>
                         </div>
                     </div>
                 </div>
@@ -245,232 +208,233 @@
             <footer class="slide-footer"><span class="slide-number">6</span></footer>
         </section>
 
-        <!-- SLIDE 7: Success Stories (Nouveau contenu) -->
+        <!-- SLIDE 7: Méthodologie (Enrichie - 4 Phases) -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">6. Exemples Concrets (Success Stories)</h1>
+                    <h1 class="slide-title">6. Méthodologie de Projet</h1>
+                    <h3 class="subtitle">Les 4 phases d'un projet sémantique</h3>
                 </div>
                 <div class="slide-body">
-                    <div class="stories-container">
-                        <!-- Cas 1 -->
-                        <div class="story-card">
-                            <div style="font-size: 2.5em; color: #4285F4; margin-bottom: 10px;">
-                                <i class="fab fa-google"></i>
-                            </div>
-                            <h4>Knowledge Graph</h4>
-                            <p>Google utilise <strong>WikiData</strong> et <strong>DBpedia</strong> pour afficher les encadrés d'information à droite des résultats, répondant aux questions sans quitter la page.</p>
-                        </div>
+                    <div class="problems-grid" style="grid-template-columns: repeat(2, 1fr);">
                         
-                        <!-- Cas 2 -->
-                        <div class="story-card">
-                            <div style="font-size: 2.5em; color: #e11d48; margin-bottom: 10px;">
-                                <i class="fas fa-city"></i>
+                        <div class="problem-item" style="border-color: #667eea;">
+                            <i class="fas fa-lightbulb" style="color: #667eea;"></i>
+                            <div>
+                                <h4>1. Création (Cadrage)</h4>
+                                <p>Définir les objectifs métiers et scénarios d'usage. Qu'est-ce qu'on cherche à résoudre ?</p>
                             </div>
-                            <h4>Ville de Montréal</h4>
-                            <p>Croisement des données ouvertes (Stationnement) avec DBpedia (Géolocalisation) pour analyser l'offre de stationnement par habitant.</p>
                         </div>
-                        
-                        <!-- Cas 3 -->
-                        <div class="story-card">
-                            <div style="font-size: 2.5em; color: #d97706; margin-bottom: 10px;">
-                                <i class="fas fa-landmark"></i>
+
+                        <div class="problem-item" style="border-color: #764ba2;">
+                            <i class="fas fa-pencil-ruler" style="color: #764ba2;"></i>
+                            <div>
+                                <h4>2. Élaboration (Modélisation)</h4>
+                                <p>Identifier les sources (internes/externes) et concevoir l'ontologie (le schéma des données).</p>
                             </div>
-                            <h4>Portails Culturels</h4>
-                            <p>Agrégation de bibliothèques et musées. Favorise la <strong>sérendipité</strong> (découvertes imprévues) en reliant des œuvres par époque ou auteur.</p>
                         </div>
+
+                        <div class="problem-item" style="border-color: #e11d48;">
+                            <i class="fas fa-tools" style="color: #e11d48;"></i>
+                            <div>
+                                <h4>3. Construction (ETL)</h4>
+                                <p>Transformation technique des données, alignement avec l'ontologie et stockage RDF.</p>
+                            </div>
+                        </div>
+
+                        <div class="problem-item" style="border-color: #10b981;">
+                            <i class="fas fa-check-circle" style="color: #10b981;"></i>
+                            <div>
+                                <h4>4. Transition (Validation)</h4>
+                                <p>Tests, déploiement du point d'accès SPARQL et formation des utilisateurs.</p>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </div>
             <footer class="slide-footer"><span class="slide-number">7</span></footer>
         </section>
 
-        <!-- SLIDE 8: Méthodologie & Outils (Nouveau contenu) -->
+        <!-- SLIDE 8: Le Défi Technique (NOUVEAU - Focus Conversion) -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">7. Méthodologie de mise en œuvre</h1>
-                    <h3 class="subtitle">Comment lancer un projet sémantique ?</h3>
+                    <h1 class="slide-title">7. L'étape critique : La Conversion</h1>
+                    <h3 class="subtitle">Passer du Tabulaire au Graphe (RDF)</h3>
                 </div>
                 <div class="slide-body">
-                    
-                    <!-- Méthode Agile -->
-                    <div class="agile-box">
-                        <h4><i class="fas fa-sync-alt"></i> Approche Agile (Preuve de Concept)</h4>
-                        <p>Ne pas tout faire d'un coup. Procéder par itérations :</p>
-                        <div style="display:flex; justify-content:center; gap:15px; margin-top:10px; font-weight:bold; color:#1e40af;">
-                            <span>1. Création</span> <i class="fas fa-arrow-right" style="color:#94a3b8; padding-top:4px;"></i>
-                            <span>2. Élaboration</span> <i class="fas fa-arrow-right" style="color:#94a3b8; padding-top:4px;"></i>
-                            <span>3. Construction</span> <i class="fas fa-arrow-right" style="color:#94a3b8; padding-top:4px;"></i>
-                            <span>4. Transition</span>
-                        </div>
-                    </div>
-
-                    <div class="tools-roles">
-                        <!-- Outils -->
-                        <div class="tools-section">
-                            <h5><i class="fas fa-tools"></i> La Boîte à Outils</h5>
-                            <ul>
-                                <li><strong>Protégé :</strong> L'outil de référence pour créer et éditer des ontologies.</li>
-                                <li><strong>Apache Jena :</strong> Framework Java pour gérer et stocker le RDF.</li>
-                                <li><strong>Virtuoso / GraphDB :</strong> Bases de données orientées graphe.</li>
+                    <div class="transformation">
+                        <div class="from-box">
+                            <div class="box-header"><i class="fas fa-table"></i><h3>Monde Tabulaire</h3></div>
+                            <p>Excel, SQL, CSV</p>
+                            <ul style="text-align:left; font-size:0.9em; margin-top:10px; color:#666;">
+                                <li>❌ Données ambiguës (homonymes)</li>
+                                <li>❌ Structure rigide</li>
+                                <li>❌ Silos isolés</li>
                             </ul>
                         </div>
                         
-                        <!-- Équipe -->
-                        <div class="team-section">
-                            <h5><i class="fas fa-users"></i> L'Équipe Idéale</h5>
-                            <ul>
-                                <li><strong>Architecte de données :</strong> Modélise les connaissances.</li>
-                                <li><strong>Expert Sémantique :</strong> Guide l'usage des standards (W3C).</li>
-                                <li><strong>Développeur :</strong> Intègre les API et les requêtes SPARQL.</li>
+                        <div class="arrow">
+                            <i class="fas fa-arrow-right"></i>
+                            <div style="font-size:0.3em; margin-top:10px; text-align:center;">Nettoyage &<br>Mapping</div>
+                        </div>
+                        
+                        <div class="to-box">
+                            <div class="box-header"><i class="fas fa-project-diagram"></i><h3>Monde du Graphe</h3></div>
+                            <p>Triplets RDF</p>
+                            <ul style="text-align:left; font-size:0.9em; margin-top:10px; color:#666;">
+                                <li>✅ URIs uniques (Désambiguïsation)</li>
+                                <li>✅ Structure flexible</li>
+                                <li>✅ Données interconnectées</li>
                             </ul>
                         </div>
                     </div>
-
+                    <div class="analogy-box" style="margin-top:20px; text-align:center;">
+                        <p><strong>Le défi majeur :</strong> Nettoyer et normaliser les données (dates, noms) pour que la machine ne fasse pas d'erreurs d'interprétation.</p>
+                    </div>
                 </div>
             </div>
             <footer class="slide-footer"><span class="slide-number">8</span></footer>
         </section>
 
-        <!-- SLIDE 9: Technologies (La Pile Sémantique) -->
+        <!-- SLIDE 9: Rôles & Outils (Adapté à l'équipe de 5) -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">8. Technologies Clés</h1>
-                    <h3 class="subtitle">La "Pile" du Web Sémantique (W3C)</h3>
+                    <h1 class="slide-title">8. Organisation & Outils</h1>
+                    <h3 class="subtitle">Architecture d'une équipe sémantique (5 personnes)</h3>
                 </div>
                 <div class="slide-body">
-                    <div class="technologies-container">
+                    <div class="tools-roles">
+                        <!-- Rôles -->
+                        <div style="flex:1.2;">
+                            <h5 style="color:#1a2980; margin-bottom:15px; font-size:1.4em;"><i class="fas fa-users"></i> Répartition des Rôles</h5>
+                            <div style="display:grid; gap:10px;">
+                                <div style="background:#f8fafc; padding:10px; border-radius:8px; border-left:4px solid #667eea;">
+                                    <strong>Architecte de Données :</strong> Conçoit l'ontologie et le modèle global.
+                                </div>
+                                <div style="background:#f8fafc; padding:10px; border-radius:8px; border-left:4px solid #764ba2;">
+                                    <strong>Expert Domaine :</strong> Valide le sens métier (Vocabulaire).
+                                </div>
+                                <div style="background:#f8fafc; padding:10px; border-radius:8px; border-left:4px solid #e11d48;">
+                                    <strong>Développeurs (x2) :</strong> ETL (Conversion) & Requêtes SPARQL.
+                                </div>
+                                <div style="background:#f8fafc; padding:10px; border-radius:8px; border-left:4px solid #10b981;">
+                                    <strong>Chef de Projet :</strong> Coordonne la méthodologie Agile.
+                                </div>
+                            </div>
+                        </div>
                         
-                        <div class="technology-item">
-                            <div class="tech-header">
-                                <div class="tech-icon"><i class="fas fa-search"></i></div>
-                                <h3>Interrogation & Logique</h3>
-                            </div>
-                            <div class="tech-details">
-                                <ul>
-                                    <li><strong>SPARQL :</strong> Le SQL du Web sémantique. Permet de poser des questions complexes.</li>
-                                    <li><strong>OWL :</strong> Ajoute de la logique (Restrictions, Cardinalités) pour le raisonnement.</li>
-                                </ul>
-                            </div>
+                        <!-- Outils -->
+                        <div style="flex:0.8;">
+                            <h5 style="color:#1a2980; margin-bottom:15px; font-size:1.4em;"><i class="fas fa-toolbox"></i> La "Stack" Technique</h5>
+                            <ul style="list-style:none;">
+                                <li style="margin-bottom:15px; padding:10px; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); border-radius:8px;">
+                                    <div style="font-weight:bold; color:#d97706;">Protégé</div>
+                                    <div style="font-size:0.9em;">Édition d'ontologies (OWL)</div>
+                                </li>
+                                <li style="margin-bottom:15px; padding:10px; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); border-radius:8px;">
+                                    <div style="font-weight:bold; color:#d97706;">Apache Jena / Fuseki</div>
+                                    <div style="font-size:0.9em;">Serveur de triplets & Endpoint SPARQL</div>
+                                </li>
+                                <li style="margin-bottom:15px; padding:10px; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); border-radius:8px;">
+                                    <div style="font-weight:bold; color:#d97706;">Python (RDFLib)</div>
+                                    <div style="font-size:0.9em;">Scripts de transformation</div>
+                                </li>
+                            </ul>
                         </div>
-
-                        <div class="technology-item">
-                            <div class="tech-header" style="background: linear-gradient(135deg, #d97706 0%, #b45309 100%);">
-                                <div class="tech-icon"><i class="fas fa-cubes"></i></div>
-                                <h3>Représentation (RDF)</h3>
-                            </div>
-                            <div class="tech-details">
-                                <ul>
-                                    <li><strong>RDF :</strong> Modèle de graphe basé sur des triplets.</li>
-                                    <li><strong>Triplet :</strong> Sujet - Prédicat - Objet.</li>
-                                    <li><em>Exemple :</em> &lt;Paris&gt; &lt;estCapitaleDe&gt; &lt;France&gt;</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="technology-item">
-                            <div class="tech-header" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
-                                <div class="tech-icon"><i class="fas fa-fingerprint"></i></div>
-                                <h3>Identification (URI)</h3>
-                            </div>
-                            <div class="tech-details">
-                                <ul>
-                                    <li><strong>URI :</strong> Identifiant unique pour chaque ressource sur le Web.</li>
-                                    <li>Assure que l'on parle exactement de la même chose partout.</li>
-                                </ul>
-                            </div>
-                        </div>
-
                     </div>
                 </div>
             </div>
             <footer class="slide-footer"><span class="slide-number">9</span></footer>
         </section>
 
-        <!-- SLIDE 10: Applications Sectorielles -->
+        <!-- SLIDE 10: Success Stories (Enrichie) -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">9. Domaines d'Application</h1>
+                    <h1 class="slide-title">9. Cas d'Usage & Valeur</h1>
                 </div>
                 <div class="slide-body">
-                    <div class="detailed-applications">
-                        
-                        <div class="application-category">
-                            <div class="category-header"><i class="fas fa-shopping-cart"></i><h3>E-Commerce</h3></div>
-                            <p>Utilisation de <strong>Schema.org</strong> (GoodRelations) pour structurer les produits, prix et avis. Améliore le référencement (SEO) et permet aux comparateurs de prix de fonctionner automatiquement.</p>
+                    <div class="stories-container">
+                        <div class="story-card">
+                            <i class="fab fa-google" style="font-size:2.5em; color:#4285F4;"></i>
+                            <h4>Google Knowledge Graph</h4>
+                            <p>Répondre directement aux questions grâce à des données structurées (WikiData), au lieu de juste lister des liens bleus.</p>
                         </div>
-
-                        <div class="application-category">
-                            <div class="category-header"><i class="fas fa-user-md"></i><h3>Santé</h3></div>
-                            <p>Interopérabilité des dossiers patients entre hôpitaux. Utilisation d'ontologies (SNOMED CT) pour unifier le vocabulaire médical et aider au diagnostic.</p>
+                        <div class="story-card">
+                            <i class="fas fa-landmark" style="font-size:2.5em; color:#e11d48;"></i>
+                            <h4>Musées & Culture</h4>
+                            <p>Favoriser la <strong>Sérendipité</strong> : Relier des œuvres par époque, auteur ou matériau à travers différents musées du monde.</p>
                         </div>
-
-                        <div class="application-category">
-                            <div class="category-header"><i class="fas fa-globe-americas"></i><h3>Open Data (LOD)</h3></div>
-                            <p><strong>Linked Open Data :</strong> Les gouvernements publient leurs données (transport, budget) sous forme liée pour favoriser la transparence et l'innovation citoyenne.</p>
+                        <div class="story-card">
+                            <i class="fas fa-city" style="font-size:2.5em; color:#10b981;"></i>
+                            <h4>Smart City (Montréal)</h4>
+                            <p>Croiser "Stationnement" et "Géolocalisation" (DBpedia) pour optimiser l'urbanisme.</p>
                         </div>
-
                     </div>
                 </div>
             </div>
             <footer class="slide-footer"><span class="slide-number">10</span></footer>
         </section>
 
-        <!-- SLIDE 11: Défis & Facteurs de Réussite -->
+        <!-- SLIDE 11: Technologies (La Pile) -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
-                    <h1 class="slide-title">10. Défis & Réussite</h1>
+                    <h1 class="slide-title">10. La Pile Technologique (W3C)</h1>
                 </div>
                 <div class="slide-body">
-                    <div class="problems-grid">
-                        
-                        <!-- Facteur de réussite -->
-                        <div class="problem-item">
-                            <i class="fas fa-chart-line"></i>
-                            <div>
-                                <h4>La Valeur Stratégique</h4>
-                                <p>Le gain principal n'est pas seulement l'outil, mais l'<strong>expertise acquise</strong> par l'organisation sur ses propres données.</p>
-                            </div>
+                    <div class="technologies-container">
+                        <div class="technology-item">
+                            <div class="tech-header"><div class="tech-icon"><i class="fas fa-search"></i></div><h3>Requête & Logique</h3></div>
+                            <div class="tech-details"><p><strong>SPARQL & OWL :</strong> Interroger et raisonner sur les données.</p></div>
                         </div>
-
-                        <!-- Facteur de réussite -->
-                        <div class="problem-item">
-                            <i class="fas fa-users-cog"></i>
-                            <div>
-                                <h4>Facteur Humain</h4>
-                                <p>Le succès dépend de l'<strong>engagement de l'équipe</strong> et de l'acceptation d'une part d'incertitude au démarrage (Agilité).</p>
-                            </div>
+                        <div class="technology-item">
+                            <div class="tech-header" style="background: linear-gradient(135deg, #d97706 0%, #b45309 100%);"><div class="tech-icon"><i class="fas fa-project-diagram"></i></div><h3>Données (RDF)</h3></div>
+                            <div class="tech-details"><p><strong>Triplets :</strong> Sujet - Prédicat - Objet.</p></div>
                         </div>
-
-                        <!-- Défi Technique -->
-                        <div class="problem-item limit-item">
-                            <i class="fas fa-exclamation-triangle"></i>
-                            <div>
-                                <h4>Qualité des Données</h4>
-                                <p>Garantir la fiabilité de données provenant de sources hétérogènes reste complexe.</p>
-                            </div>
+                        <div class="technology-item">
+                            <div class="tech-header" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);"><div class="tech-icon"><i class="fas fa-fingerprint"></i></div><h3>Identifiant (URI)</h3></div>
+                            <div class="tech-details"><p><strong>URI :</strong> Identifiant unique universel.</p></div>
                         </div>
-
-                        <!-- Défi Technique -->
-                        <div class="problem-item limit-item">
-                            <i class="fas fa-tachometer-alt"></i>
-                            <div>
-                                <h4>Performance</h4>
-                                <p>Traiter des milliards de triplets en temps réel demande une infrastructure robuste.</p>
-                            </div>
-                        </div>
-
                     </div>
                 </div>
             </div>
             <footer class="slide-footer"><span class="slide-number">11</span></footer>
         </section>
 
-        <!-- SLIDE 12: Conclusion -->
+        <!-- SLIDE 12: Facteurs de Réussite -->
+        <section class="slide">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <h1 class="slide-title">11. Facteurs de Réussite</h1>
+                    <h3 class="subtitle">L'humain au cœur de la technologie</h3>
+                </div>
+                <div class="slide-body">
+                    <div class="problems-grid">
+                        <div class="problem-item">
+                            <i class="fas fa-users-cog"></i>
+                            <div>
+                                <h4>Engagement de l'équipe</h4>
+                                <p>Accepter une part d'incertitude initiale. C'est un processus itératif d'apprentissage.</p>
+                            </div>
+                        </div>
+                        <div class="problem-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>Capitalisation</h4>
+                                <p>Le vrai gain est la <strong>connaissance profonde</strong> que l'entreprise acquiert sur ses propres données en les modélisant.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="slide-footer"><span class="slide-number">12</span></footer>
+        </section>
+
+        <!-- SLIDE 13: Conclusion -->
         <section class="slide">
             <div class="slide-content">
                 <div class="slide-header">
@@ -478,84 +442,47 @@
                 </div>
                 <div class="slide-body">
                     <div class="conclusion-box">
-                        <p>Le Web Sémantique n'est pas une simple évolution technique, c'est un changement de paradigme : <strong>briser les silos pour connecter le savoir.</strong></p>
-                        <p>Il prépare le terrain pour l'Intelligence Artificielle de demain, capable non seulement de lire, mais de <strong>comprendre</strong>.</p>
+                        <p>Nous avons les outils, nous avons la méthodologie et nous avons l'équipe.</p>
+                        <p>Le Web Sémantique n'est plus une utopie académique, c'est le <strong>socle indispensable de l'IA moderne</strong>.</p>
                     </div>
-
-                    <div class="perspectives-grid">
-                        <div class="perspective-item">
-                            <i class="fas fa-check-circle"></i>
-                            <h4>Interopérabilité</h4>
-                        </div>
-                        <div class="perspective-item">
-                            <i class="fas fa-rocket"></i>
-                            <h4>Innovation</h4>
-                        </div>
-                        <div class="perspective-item">
-                            <i class="fas fa-brain"></i>
-                            <h4>Intelligence</h4>
-                        </div>
-                    </div>
-
                     <div class="final-statement">
                         <h3>Merci de votre attention !</h3>
-                    </div>
-                </div>
-            </div>
-            <footer class="slide-footer"><span class="slide-number">12</span></footer>
-        </section>
-
-        <!-- SLIDE 13: Démo Technique (Bonus) -->
-        <section class="slide">
-            <div class="slide-content">
-                <div class="slide-header">
-                    <h1 class="slide-title">Démonstration Technique</h1>
-                    <h3 class="subtitle">Implémentation simple RDF/SPARQL en Python</h3>
-                </div>
-                <div class="slide-body">
-                    <div class="demo-container">
-                        <div class="demo-column">
-                            <h3><i class="fas fa-code"></i> Python & RDFLib</h3>
-                            <div class="code-example">
-<pre>from rdflib import Graph, Namespace, RDF
-
-g = Graph()
-EX = Namespace("http://fac.ma/")
-
-# Création des données (Triplets)
-etudiant = EX.Ahmed
-cours = EX.WebSemantique
-
-g.add((etudiant, RDF.type, EX.Etudiant))
-g.add((etudiant, EX.etudie, cours))</pre>
-                            </div>
-                        </div>
-                        
-                        <div class="demo-column">
-                            <h3><i class="fas fa-search"></i> Requête SPARQL</h3>
-                            <div class="code-example">
-<pre>SELECT ?nom
-WHERE {
-    ?x rdf:type ex:Etudiant .
-    ?x ex:etudie ex:WebSemantique .
-}</pre>
-                            </div>
-                            <div class="results">
-                                <p><strong>Résultat :</strong> La machine comprend que "Ahmed" est l'entité recherchée.</p>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
             <footer class="slide-footer"><span class="slide-number">13</span></footer>
         </section>
 
+        <!-- SLIDE 14: Démo (Bonus) -->
+        <section class="slide">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <h1 class="slide-title">Annexe : Démo Python</h1>
+                </div>
+                <div class="slide-body">
+                    <div class="demo-container">
+                        <div class="demo-column">
+                            <h3><i class="fas fa-code"></i> Code RDFLib</h3>
+                            <pre style="background:#1e1e1e; color:#fff; padding:10px; border-radius:5px; font-size:0.9em;">
+g.add((EX.Ahmed, RDF.type, EX.Etudiant))
+g.add((EX.Ahmed, EX.etudie, EX.WebSem))
+                            </pre>
+                        </div>
+                        <div class="demo-column">
+                            <h3><i class="fas fa-database"></i> Résultat SPARQL</h3>
+                            <div class="results" style="padding:10px; background:#e0f2fe; border-radius:5px;">
+                                <p>Machine : "J'ai identifié 1 étudiant étudiant le Web Sémantique : <strong>Ahmed</strong>"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="slide-footer"><span class="slide-number">14</span></footer>
+        </section>
+
     </main>
 
-    <!-- Points de navigation (Générés par JS) -->
     <div class="slide-dots" id="slideDots"></div>
-
-    <!-- Lien vers le fichier JavaScript mis à jour -->
     <script src="js/script.js"></script>
 </body>
 </html>
